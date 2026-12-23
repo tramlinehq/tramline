@@ -1,0 +1,6 @@
+---
+ignore:
+  # jwt: a non-numeric `nbf` claim skips the Not Before check (Low).
+  # Fixed only in jwt >= 3.3.1, and descope requires jwt ~> 2.7.
+  # Remove once descope allows jwt 3.
+  - GHSA-gp6v-qjfx-hrxc
